@@ -1,3 +1,3 @@
 ## :octocat: Description :octocat:
 Repo containing the library used by core-createstructure  manager-createstructure
-![createstructure/libraries-createstructure](https://opengraph.githubassets.com/72364e818bfdd65899ba491f253da3377f2e9cf314ae5c443bb79478a0cb5e75/createstructure/libraries-createstructure)
+![createstructure/libraries-createstructure](https://opengraph.githubassets.com/ecc96a7b211cee3cf9169144dc350c0b8cf4cb852eefe7392d090fa312db54cf/createstructure/libraries-createstructure)
