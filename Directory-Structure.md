@@ -13,7 +13,10 @@
 └── docs # documentation
     ├── CHANGELOG.md
     ├── LICENSE
-    └── README.md
+    ├── README.md
+    ├── docs # documentation
+    │   └── libraries-createstructure-Class-UML.svg
+    └── libraries-createstructure.drawio
 
-2 directories, 10 files
+3 directories, 12 files
 ```
